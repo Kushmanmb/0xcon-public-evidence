@@ -1,0 +1,50 @@
+{
+  "assessment_date": "2026-12-07",
+  "assessment_verdict": "QUALIFIED_POSITIVE_RESULTS_LIMITED_SCOPE",
+  "disclosure_scope": "Non-sensitive synthetic test artifacts and verdict summary",
+  "engagement": "0XCON-FOUNDRY-001",
+  "export_version": "1.0",
+  "exported_original_artifacts": {
+    "breakpoint-echo-4mu_tjy_/breakpoint-echo-results.log": "ebf4287a1be26e3866ee3e2405999f0eb480a41af9369f48f567756b2adc2c1f",
+    "breakpoint-first-strike-uaisdpmh/breakpoint-harness.mjs": "abad8bdcedd7a908351eee4d8d8ec4eb49ba0f3fde4091a82e701d9623971e07",
+    "breakpoint-first-strike-uaisdpmh/breakpoint-results.log": "ebf4287a1be26e3866ee3e2405999f0eb480a41af9369f48f567756b2adc2c1f",
+    "breakpoint-pressure-4u_f9zrn/breakpoint-pressure-results.log": "a9743b1140d15cd8591f6ccb6933bb18a3cc8427c43bad402fe8256254503578",
+    "breakpoint-pressure-4u_f9zrn/breakpoint-pressure.mjs": "855a62bfaa48894de0faaf473139566d69cd5bffb934409b958deb31972d6f78"
+  },
+  "formal_gate_status": {
+    "formally_accepted": 0,
+    "not_verified": 1,
+    "partial_evidence": 9,
+    "total": 10
+  },
+  "limitations": [
+    "Upstream regression totals are reported from the internal assessment; their full logs are not included.",
+    "Six reproduced tests are not additional unique cases.",
+    "No independent end-to-end payment lifecycle verification.",
+    "Explicit retry refusal under uncertainty is not independently established by these harnesses.",
+    "Deduplication-removed negative control was not executed in the exported tests.",
+    "No cross-process concurrency verification.",
+    "No PASSCONTROL interoperability execution.",
+    "No real payments or blockchain settlement.",
+    "No production testing or production changes.",
+    "No independently verified external timestamp.",
+    "Not a comprehensive security audit or certification."
+  ],
+  "operation": "FOUNDRY SHIELD",
+  "original_internal_archive_sha256": "e5a3b5641411fc3a4ffc2e491e5e0c9c4c7c71f85f1441d1271b2e198a793852",
+  "publisher": "BeyondGlobal / 0XCON",
+  "schema_version": "1.0",
+  "sdk_version": "0.4.5",
+  "test_results": {
+    "diagnostic_correction": "Opening hashbang replaced by two slash characters",
+    "diagnostic_safefetch_passed": 19,
+    "independent_unique_failed": 0,
+    "independent_unique_passed": 11,
+    "original_combined_execution": "FAILED",
+    "original_engines_passed": 14,
+    "same_harness_reproduced": 6,
+    "total_unique_successful_cases": 44
+  },
+  "upstream_repository": "sapphire-japan/machine-utility-foundry",
+  "upstream_revision": "4e86c54dd6f7876cd98ed43fd847412eb6fc815b"
+}

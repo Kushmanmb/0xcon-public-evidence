@@ -53,7 +53,7 @@ Each authorized evidence release should contain:
 
 | Release | Version | Status |
 | --- | --- | --- |
-| No evidence releases published | - | Pending authorization |
+| [FOUNDRY SHIELD](foundry-shield/v1.0/) | 1.0 | Authorized public evidence export |
 
 ## Intellectual Property
 
