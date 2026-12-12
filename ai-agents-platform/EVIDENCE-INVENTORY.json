@@ -1,0 +1,178 @@
+{
+  "classification": "LIMITED DOCUMENTATION REVIEW — RECOVERY NOT INDEPENDENTLY TESTED",
+  "version": "1",
+  "date": "2026-12-12",
+  "source_revision": "43c97c597570b17207f019717c791dddec3b1b31",
+  "published_manifest_url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/manifest.json",
+  "published_manifest_sha256": "8d2331a30c26f2099e121eb4c8421c09046529650d65b2401f0bdcd7c72248e2",
+  "manifest_sha256_independently_recomputed": true,
+  "upstream_artifacts_copied": false,
+  "historical_originals": {
+    "reported_hash_matches": 5,
+    "raw_verification_records": "not recovered",
+    "unavailable_scenario_count": 5,
+    "reference_publication_revision": "e1c614d54b2699700d577142b75bcef866b51c60",
+    "reference_url": "https://github.com/Artem7898/ai-agents-platform/blob/e1c614d54b2699700d577142b75bcef866b51c60/docs/evidence/side-effects/crash-proof.json",
+    "reference_git_blob_sha": "e1fdd6dd184ca3f299b41f083addad60ff9cc183",
+    "reference_retrieval_status": "PASS",
+    "original_scenario_bytes_recovered": 0,
+    "scenario_references": [
+      {
+        "historical_artifact_path": "test_authoritative_non_accepta0/non-acceptance-retry-evidence.json",
+        "published_expected_sha256": "58d9b3aef3b331c02fc4a7ac442e9091e9ffd7e0198fcacfeda3288d34771f5e",
+        "original_file_bytes": "not recovered",
+        "observed_sha256": null,
+        "independent_hash_status": "NOT TESTED"
+      },
+      {
+        "historical_artifact_path": "test_delayed_provider_lookup_n0/delayed-provider-evidence.json",
+        "published_expected_sha256": "67a77c020e54d313289a540b4d616c43ac09e558bf4a80baeb29c13c77e92ae1",
+        "original_file_bytes": "not recovered",
+        "observed_sha256": null,
+        "independent_hash_status": "NOT TESTED"
+      },
+      {
+        "historical_artifact_path": "test_delayed_provider_lookup_n1/delayed-provider-evidence.json",
+        "published_expected_sha256": "772a4e3488ff33804bb647d03db55e88fc4a12b214d4a1a39d648aec7809b7bf",
+        "original_file_bytes": "not recovered",
+        "observed_sha256": null,
+        "independent_hash_status": "NOT TESTED"
+      },
+      {
+        "historical_artifact_path": "test_independent_provider_nega0/negative-control-evidence.json",
+        "published_expected_sha256": "3e18c5cca11f5dde1327a4aa3fb147104f30652475763e606755514b33bd3113",
+        "original_file_bytes": "not recovered",
+        "observed_sha256": null,
+        "independent_hash_status": "NOT TESTED"
+      },
+      {
+        "historical_artifact_path": "test_provider_accepted_then_si0/side-effects-crash-evidence.json",
+        "published_expected_sha256": "5a28c9614e5700954295fd4924562ac815866e85c3063a1ac9edc0bb1cfa38b0",
+        "original_file_bytes": "not recovered",
+        "observed_sha256": null,
+        "independent_hash_status": "NOT TESTED"
+      }
+    ]
+  },
+  "fresh_manifest_entries": [
+    {
+      "path": "cases/scenario-1.json",
+      "published_sha256": "558c34c0223d252d86c52bb34453f594742ae950987594d343b1ebfd1ed57de6",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/cases/scenario-1.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "558c34c0223d252d86c52bb34453f594742ae950987594d343b1ebfd1ed57de6",
+      "byte_count": 6218,
+      "git_blob_sha": "5281dab81e93cd8a0e5c620308652805bf1c44a3"
+    },
+    {
+      "path": "cases/scenario-2.json",
+      "published_sha256": "bbc1c046eb3dcd1676fb43e952ee46367dedca7291fa0c9eeae96c07cef53b6f",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/cases/scenario-2.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "bbc1c046eb3dcd1676fb43e952ee46367dedca7291fa0c9eeae96c07cef53b6f",
+      "byte_count": 6950,
+      "git_blob_sha": "bdec1cbf6814d448827b827df10fe986b31189fc"
+    },
+    {
+      "path": "cases/scenario-3.json",
+      "published_sha256": "a6747ae1d19af6d83eb027536c2d06c8f41d16a28554331525c9ab85c7611867",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/cases/scenario-3.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "a6747ae1d19af6d83eb027536c2d06c8f41d16a28554331525c9ab85c7611867",
+      "byte_count": 6954,
+      "git_blob_sha": "99c0bc89444c4af00cb0ea570842ec59d97f39c2"
+    },
+    {
+      "path": "cases/scenario-4.json",
+      "published_sha256": "002d6ca1081b7f91a1a1636d3433b933a26caa7ead64ccb6cb01156f889c93b6",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/cases/scenario-4.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "002d6ca1081b7f91a1a1636d3433b933a26caa7ead64ccb6cb01156f889c93b6",
+      "byte_count": 1264,
+      "git_blob_sha": "a1c784a38a1558ad2eb17dd7bd9787b5328a8e98"
+    },
+    {
+      "path": "cases/scenario-5.json",
+      "published_sha256": "cadd3c16656390abcc011097de95f74b7c11010076d42054d316fd5365a3aa96",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/cases/scenario-5.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "cadd3c16656390abcc011097de95f74b7c11010076d42054d316fd5365a3aa96",
+      "byte_count": 5835,
+      "git_blob_sha": "d9f4092b5afdbe2ef00ab6b19a144e3ddb30d12c"
+    },
+    {
+      "path": "logs/killed-worker.log",
+      "published_sha256": "b443a85eabe428a069d4ddc1359ead2c773625b5f60405920097dd6ad3ff38a7",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/logs/killed-worker.log",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "b443a85eabe428a069d4ddc1359ead2c773625b5f60405920097dd6ad3ff38a7",
+      "byte_count": 29,
+      "git_blob_sha": "8bf15e114954ca3d181c14b4c438013a0473310f"
+    },
+    {
+      "path": "provenance.json",
+      "published_sha256": "ca11350bd068532498395ba88f8f88c81d657f6f7bc6d0921befa15426fd135f",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/provenance.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "ca11350bd068532498395ba88f8f88c81d657f6f7bc6d0921befa15426fd135f",
+      "byte_count": 455,
+      "git_blob_sha": "bd2f6dab650bfb4f4459a07767e41b6c228615ee"
+    },
+    {
+      "path": "pytest-results.xml",
+      "published_sha256": "2c492d058925f837e3c16827e4188f123d724db200f582d97cc703a6fbd72b03",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/pytest-results.xml",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "2c492d058925f837e3c16827e4188f123d724db200f582d97cc703a6fbd72b03",
+      "byte_count": 1046,
+      "git_blob_sha": "f37d5bb9e277d05f88a83af99568424101182aa2"
+    },
+    {
+      "path": "run.json",
+      "published_sha256": "6bf042c540baf6fb7be58f19996a226a25e3b2a71e613c09a057b9713dbec070",
+      "sha256_format_valid": true,
+      "url": "https://github.com/Artem7898/ai-agents-platform/blob/43c97c597570b17207f019717c791dddec3b1b31/docs/evidence/recovery-audit/bundle/run.json",
+      "independent_hash_status": "PASS",
+      "observed_sha256": "6bf042c540baf6fb7be58f19996a226a25e3b2a71e613c09a057b9713dbec070",
+      "byte_count": 960,
+      "git_blob_sha": "a81a7aa7bff7f2396922615f97fb42cee27d36bb"
+    }
+  ],
+  "manifest_verification": {
+    "expected_sha256": "8d2331a30c26f2099e121eb4c8421c09046529650d65b2401f0bdcd7c72248e2",
+    "observed_sha256": "8d2331a30c26f2099e121eb4c8421c09046529650d65b2401f0bdcd7c72248e2",
+    "byte_count": 948,
+    "git_blob_sha": "f06876a6f47a363f043ac0f662690953ceb24e46",
+    "status": "PASS"
+  },
+  "independent_hash_negative_control": {
+    "source": "cases/scenario-1.json",
+    "mutation": "XOR first byte with 0x01 on in-memory copy",
+    "changed_sha256": "7b48a7358cde232a84db2c307e0ef71231e1defcae42c7a6014336889321619b",
+    "original_unchanged": true,
+    "status": "PASS",
+    "scope": "digest mismatch only, not upstream verifier rejection"
+  },
+  "upstream_offline_verifier_status": "NOT TESTED",
+  "recovery_execution_status": "NOT TESTED",
+  "release_files": [
+    "ATTRIBUTION.md",
+    "CLAIM-EVIDENCE-MATRIX.md",
+    "EVIDENCE-INVENTORY.json",
+    "LIMITATIONS.md",
+    "PROVENANCE.md",
+    "README.md",
+    "RELEASE-NOTES.md",
+    "SHA256SUMS.txt",
+    "VERIFICATION-RECORD.md"
+  ],
+  "verdict": "LIMITED DOCUMENTATION REVIEW — RECOVERY NOT INDEPENDENTLY TESTED"
+}
