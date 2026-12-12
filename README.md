@@ -51,9 +51,77 @@ Each authorized evidence release should contain:
 
 ## Evidence Release Register
 
-| Release | Version | Status |
+| Release | Version / stage | Published scope |
 | --- | --- | --- |
-| [FOUNDRY SHIELD](foundry-shield/v1.0/) | 1.0 | Authorized public evidence export |
+| [FOUNDRY SHIELD](foundry-shield/v1.0/) · [Pinned evidence](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/foundry-shield/v1.0) | 1.0 | Authorized public evidence export; qualified positive results within the tested synthetic scope. |
+| [CROSS-SEAL-001](cross-seal-001/) · [Pinned envelope and timestamp proof](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/cross-seal-001) | 001 / PRE_OUTCOME | Published pre-outcome commitment and associated OpenTimestamps proof; not an outcome disclosure or assessment verdict. |
+| [OPEN PROOF — AI Agents Platform](ai-agents-platform/) · [Pinned release](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/ai-agents-platform) | Public v1 (RC1) | Authorized public release; 11/11 post-publication SHA-256 comparisons matched. LIMITED DOCUMENTATION REVIEW — RECOVERY NOT INDEPENDENTLY TESTED. |
+
+Pinned links resolve to the immutable repository snapshot at commit
+`91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7`. For AI Agents Platform, this is the publication commit;
+for the other entries, it identifies their preserved contents at that
+snapshot, not necessarily their original publication commits.
+
+## Operation OPEN PROOF
+
+OPEN PROOF is an evidence publication initiative for independently
+reviewable engineering research. Releases preserve evidence provenance,
+record verification methods and results, distinguish independently
+checked findings from project-reported claims, and document limitations.
+
+Publication requires explicit authorization of the release contents.
+An approved archive and its commitments must remain unchanged.
+Material revisions require a separately identified release and renewed
+approval. Publication does not constitute certification, endorsement,
+or authorization for additional testing.
+
+## How to verify published evidence
+
+1. Open the relevant pinned evidence link in the release register.
+2. Read the release-specific README, scope, limitations and provenance.
+3. Download the exact raw files or original archive; do not normalize
+   line endings, reserialize JSON or regenerate the archive.
+4. Recompute SHA-256 over the raw bytes and compare with the applicable
+   published checksum manifest or detached archive commitment.
+5. Record the pinned commit, expected and observed digests, and any
+   unavailable files or mismatches.
+
+For example, on Linux or WSL, from a directory containing the exact
+manifest-listed files:
+
+```sh
+sha256sum -c SHA256SUMS.txt
+```
+
+On Windows PowerShell, compute a digest for an individual downloaded
+file and compare it with its published expected digest:
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\SHA256SUMS.txt"
+```
+
+For the approved AI Agents Platform archive, the independent archive
+commitment is:
+
+```text
+935f205981619dd2c455cab219407077f0da5584f4e6e498db75cfc7270c7b7d
+```
+
+See the [detached commitment](https://github.com/Kushmanmb/0xcon-public-evidence/blob/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/ai-agents-platform/OPEN_PROOF_AI_AGENTS_PLATFORM_PUBLIC_v1_RC1.zip.sha256)
+and [release manifest](https://github.com/Kushmanmb/0xcon-public-evidence/blob/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/ai-agents-platform/SHA256SUMS.txt).
+The manifest covers the eight other component documents; the archive
+commitment is separate.
+
+CROSS-SEAL-001 uses a different evidence format: consult its pre-outcome
+envelope and associated timestamp proof. The existence of a proof file
+alone does not establish independent timestamp verification or an outcome.
+
+A matching digest establishes byte-level integrity relative to the
+expected commitment, not the truth of every claim in the file. It does
+not establish semantic correctness, recovery behavior, production
+reliability or comprehensive security. For AI Agents Platform, the
+upstream semantic verifier and independent recovery execution remain
+NOT TESTED.
 
 ## Intellectual Property
 
