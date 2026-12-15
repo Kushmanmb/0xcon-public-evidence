@@ -53,7 +53,7 @@ Each authorized evidence release should contain:
 
 | Release | Version / stage | Published scope |
 | --- | --- | --- |
-| [FOUNDRY SHIELD](foundry-shield/v1.0/) · [Pinned evidence](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/foundry-shield/v1.0) | 1.0 | Authorized public evidence export; qualified positive results within the tested synthetic scope. |
+| [FOUNDRY SHIELD](foundry-shield/v1.0/) · [Pinned evidence](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/foundry-shield/v1.0) | 1.0 | Authorized public evidence export; qualified positive results within the tested synthetic scope. **[Provenance correction — Addendum 001](foundry-shield/addendum-001/)** (read alongside v1.0). |
 | [CROSS-SEAL-001](cross-seal-001/) · [Pinned envelope and timestamp proof](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/cross-seal-001) | 001 / PRE_OUTCOME | Published pre-outcome commitment and associated OpenTimestamps proof; not an outcome disclosure or assessment verdict. |
 | [OPEN PROOF — AI Agents Platform](ai-agents-platform/) · [Pinned release](https://github.com/Kushmanmb/0xcon-public-evidence/tree/91d6a6c22d69c0a82e5f275266bfd5bc85c28e13c23faa3e912fa247b9dd80e7/ai-agents-platform) | Public v1 (RC1) | Authorized public release; 11/11 post-publication SHA-256 comparisons matched. LIMITED DOCUMENTATION REVIEW — RECOVERY NOT INDEPENDENTLY TESTED. |
 
