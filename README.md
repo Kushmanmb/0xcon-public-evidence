@@ -67,6 +67,7 @@ snapshot, not necessarily their original publication commits.
 These entries reproduce authorized summary text only. Confidential reports and raw evidence are not published. The summaries are not independently reproducible evidence releases.
 
 - [OPERATION RECEIPT SHIELD — ReceiptOS](receipt-shield/v1.0/README.md) — Authorized summary.
+- [Stamp — Phase I](stamp/phase-i/README.md) — Authorized summary: independent reproduction of Stamp's offline results.
 
 ## Internal Process Case Studies
 
