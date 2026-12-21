@@ -62,6 +62,12 @@ Pinned links resolve to the immutable repository snapshot at commit
 for the other entries, it identifies their preserved contents at that
 snapshot, not necessarily their original publication commits.
 
+## Public Assessment Summaries
+
+These entries reproduce authorized summary text only. Confidential reports and raw evidence are not published. The summaries are not independently reproducible evidence releases.
+
+- [OPERATION RECEIPT SHIELD — ReceiptOS](receipt-shield/v1.0/README.md) — Authorized summary.
+
 ## Internal Process Case Studies
 
 - [Evidence Note 001 — Human Review in Action](evidence-note-001/v1.0/) · [Pinned note and checksum](https://github.com/Kushmanmb/0xcon-public-evidence/tree/0bc0e94a9d1c1e069afcb99c0b54345890e63ff60bd7b3fb9c840768aa1cd9f6/evidence-note-001/v1.0) — Version 1.0; sanitized staging rehearsal, report correction and delivery-integrity comparison. Internal documentary evidence only; not independent third-party assurance or a production-readiness verdict.
