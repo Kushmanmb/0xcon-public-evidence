@@ -68,6 +68,7 @@ These entries reproduce authorized summary text only. Confidential reports and r
 
 - [OPERATION RECEIPT SHIELD — ReceiptOS](receipt-shield/v1.0/README.md) — Authorized summary.
 - [Stamp — Phase I](stamp/phase-i/README.md) — Authorized summary: independent reproduction of Stamp's offline results.
+- [BT-013 — xAgentConnect](xagentconnect/v1.0/README.md) — Authorized summary.
 
 ## Internal Process Case Studies
 
