@@ -82,6 +82,8 @@ snapshot, not necessarily their original publication commits.
 These entries reproduce authorized summary text only. Confidential reports and raw evidence are not published. The summaries are not independently reproducible evidence releases.
 
 - [OPERATION RECEIPT SHIELD — ReceiptOS](receipt-shield/v1.0/README.md) — Authorized summary.
+- [OPERATION RECEIPT SHIELD — v1.1](receipt-shield/v1.1/README.md) — Authorized summary: independent synthetic approval-scope comparison.
+- [OPERATION RECEIPT SHIELD — v1.2](receipt-shield/v1.2/README.md) — Authorized summary: independent one-use authorization and payment retry comparison.
 - [Stamp — Phase I](stamp/phase-i/README.md) — Authorized summary: independent reproduction of Stamp's offline results.
 - [BT-013 — xAgentConnect](xagentconnect/v1.0/README.md) — Authorized summary.
 
