@@ -86,6 +86,7 @@ These entries reproduce authorized summary text only. Confidential reports and r
 - [OPERATION RECEIPT SHIELD — v1.2](receipt-shield/v1.2/README.md) — Authorized summary: independent one-use authorization and payment retry comparison.
 - [Stamp — Phase I](stamp/phase-i/README.md) — Authorized summary: independent reproduction of Stamp's offline results.
 - [BT-013 — xAgentConnect](xagentconnect/v1.0/README.md) — Authorized summary.
+- [CORE-SHIELD-001 — CoreGuard Global](core-shield/v1.0/CORE-SHIELD-001-Public-Assessment-Summary.pdf) — Authorized public assessment summary (PDF). [SHA-256 checksum](core-shield/v1.0/SHA256SUMS.txt).
 
 ## Internal Process Case Studies
 
