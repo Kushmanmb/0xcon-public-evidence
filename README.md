@@ -2,7 +2,7 @@
 
 ## Official Public Evidence Repository
 
-**Engineering Beyond Boundaries**
+**Intelligence Beyond the Noise**
 
 This repository provides publicly retrievable, independently
 verifiable evidence published by BeyondGlobal and 0XCON.
@@ -12,6 +12,21 @@ Founder and Owner: Matthew Brace
 Website: https://0xcon.org
 
 Contact: contact@0xcon.org
+
+## Work with 0XCON
+
+BeyondGlobal / 0XCON provides independent cybersecurity and blockchain intelligence assessments, with an emphasis on documented scope, reproducible findings and explicit limitations.
+
+For commercial assessment inquiries, visit [0xcon.org](https://0xcon.org) or email [contact@0xcon.org](mailto:contact@0xcon.org). Include the proposed scope, relevant project links, requested deliverables and timeline. Engagements are subject to scope agreement and availability.
+
+This repository is a public evidence library, not an ordering system. Published research and assessment summaries do not constitute certification, endorsement or a guarantee of security.
+
+## Browse the evidence
+
+- [Evidence releases and pinned artifacts](#evidence-release-register)
+- [Authorized public assessment summaries](#public-assessment-summaries)
+- [Internal process case studies](#internal-process-case-studies)
+- [Independent verification instructions](#how-to-verify-published-evidence)
 
 ## Mission
 
