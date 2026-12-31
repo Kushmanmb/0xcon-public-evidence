@@ -87,6 +87,7 @@ These entries reproduce authorized summary text only. Confidential reports and r
 - [Stamp — Phase I](stamp/phase-i/README.md) — Authorized summary: independent reproduction of Stamp's offline results.
 - [BT-013 — xAgentConnect](xagentconnect/v1.0/README.md) — Authorized summary.
 - [CORE-SHIELD-001 — CoreGuard Global](core-shield/v1.0/CORE-SHIELD-001-Public-Assessment-Summary.pdf) — Authorized public assessment summary (PDF). [SHA-256 checksum](core-shield/v1.0/SHA256SUMS.txt).
+- [OPERATION HANDOFF SHIELD — 0XCON-PMP-001](handoff-shield/v1.0/README.md) — Authorized public assessment summary.
 
 ## Internal Process Case Studies
 
